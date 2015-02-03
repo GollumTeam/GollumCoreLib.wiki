@@ -1,4 +1,4 @@
-[FR](Accueil)
+[FR](Accueil) - [EN](Home)
 
 # Welcome to the GollumCoreLib wiki!
 
