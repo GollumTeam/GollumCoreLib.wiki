@@ -5,8 +5,8 @@ FR - EN
 
 
 * Start with Lib
-** Minimal Mod 
-** Basic block 
-** Basic item 
+ * Minimal Mod 
+ * Basic block 
+ * Basic item 
 * Configuration
 * Building
