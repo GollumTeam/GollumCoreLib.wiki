@@ -7,7 +7,6 @@
     * Bloc basique
     * Item basique 
     * Configuration basique 
-    * 
 * Les traductions (i18n)
 * Configuration
    * Chargement
